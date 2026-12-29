@@ -26,10 +26,10 @@ Before loading an add-on, ETA Player checks:
 
 On a Mac, `codesign -v --detached SHA256SUMS.sig SHA256SUMS` checks the signature too. The format is described in `packaging/verify.sh` in [bae-core](https://github.com/etaaudio/bae-core), which does the same check with openssl.
 
-ETA's certificate is self-signed (CN=ETA Audio), so it is trusted by its fingerprint, not by a chain:
+ETA's certificate is self-signed (CN=ETA Audio 2026), so it is trusted by its fingerprint, not by a chain:
 
 ```
-SHA-256: E9:63:C6:97:CD:C2:F5:FC:7C:C6:78:C0:D5:F5:27:75:C0:09:FA:3F:52:97:1E:D5:B0:E4:65:9D:18:93:EC:EF
+SHA-256: 3B:F3:12:67:79:69:D1:55:2D:E0:1A:63:41:FF:DB:EB:2A:C8:9A:68:21:45:1B:F5:67:0A:A0:BE:D0:1B:C8:EB
 ```
 
 ## License
